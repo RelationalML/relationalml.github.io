@@ -11,7 +11,7 @@
       scholar: https://scholar.google.com/citations?user=parDMogAAAAJ
       thesis: "On the Challenges in Training Sparse Neural Networks From Scratch"
       description: "I work on building provable algorithms for deep learning and am currently interested in algorithms related to sparsity in neural nets. Specifically I am interested in the Lottery Ticket Hypothesis and how it can help identify the underlying structure of a learnt network. I completed my Master's from the Electrical and Computer Engineering Department at Carnegie Mellon University."
-      next: RSDE 2 at Microsoft Research
+      next: Qualcomm AI Research
 
 - role: PostDocs
   members:
@@ -36,7 +36,7 @@
       url: https://chaoedisonzhouucl.github.io/
       scholar: https://scholar.google.com/citations?user=ttO5HpQAAAAJ
       description: "I focus on understanding the intricate dynamics of training and fine-tuning in machine learning models, with the goal of developing more efficient and effective learning algorithms. My research explores how optimization processes evolve and how we can refine these methods to improve performance. Currently, I am particularly interested in gradient compression techniques. I obtained my PhD under the supervision of Prof. Miguel Rodrigues at University College London, UK."
-      next: 
+      next: China Mobile
 
 - role: Research scientists
   members:
